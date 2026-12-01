@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes and Elements</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f0f9ff;
+        }
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+        button {
+            background: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+        }
+        button:hover {
+            background: green;
+        }
+        input:focus {
+            border: 2px solid blue;
+            outline: none;
+        }
+        li:first-child {
+            color: red;
+        }
+        p::first-letter {
+            font-size: 30px;
+            color: purple;
+        }
+    </style>
+</head>
+<body>
+<h1>Welcome to CSS</h1>
+<p>Learn pseudo-classes and pseudo-elements. </p>
+<button>Click Me</button>
+<br><br>
+<input type="text" placeholder="Enter your name">
+<h2>Subjects</h2>
+<ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ul>
+</body>
+</html>
