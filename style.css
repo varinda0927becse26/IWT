@@ -1,0 +1,12 @@
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid blue;
+    text-align: center;
+}
