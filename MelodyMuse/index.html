@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | MelodyMuse</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <span style="font-size:1.5rem">&#9835;</span> MelodyMuse
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto gap-lg-2">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Mood
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="mood-midnight.html">Midnight Thoughts</a></li>
+            <li><a class="dropdown-item" href="mood-in-love.html">In Love</a></li>
+            <li><a class="dropdown-item" href="mood-main-character.html">Main Character</a></li>
+            <li><a class="dropdown-item" href="mood-nostalgic.html">Nostalgic</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="my-playlists.html">My Playlists</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="diary.html">Music Diary</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="about.html">About</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+  <div class="container py-5">
+    <div class="row align-items-center gy-4 py-lg-4">
+      <div class="col-lg-7 text-center text-lg-start">
+        <span class="chip mb-3">&#9834; Welcome to MelodyMuse</span>
+        <h1 class="display-font display-3 fw-bold">Your Music, <br>Your Mood, <span class="text-gradient">Your Memories</span></h1>
+        <p class="lead text-muted mt-3">
+          MelodyMuse matches music to how you feel. Pick a mood, press play,
+          and let every song find its place in your story.
+        </p>
+        <div class="d-flex gap-3 justify-content-center justify-content-lg-start mt-4">
+          <a href="#moods" class="btn btn-brand">Explore Your Mood</a>
+          <a href="my-playlists.html" class="btn btn-outline-brand">My Playlists</a>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center">
+        <img src="https://i.pinimg.com/736x/b5/bc/97/b5bc97531d6160d00a946512ab92af89.jpg" alt="Pink headphones on a soft background" class="img-fluid rounded-4 shadow-lg" style="max-height:380px">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPLORE YOUR MOOD ================= -->
+<section id="moods" class="container py-5">
+  <div class="text-center mb-5">
+    <h2 class="section-title d-inline-block">Explore Your Mood</h2>
+    <p class="text-muted mt-3">How are you feeling today? Tap a card to open its playlist.</p>
+  </div>
+
+  <div class="row g-4">
+    <!-- Mood card 1: Midnight Thoughts -->
+    <div class="col-md-6 col-lg-3">
+      <a href="mood-midnight.html" class="text-decoration-none">
+        <div class="card mood-card">
+          <img src="https://images.pexels.com/photos/375114/pexels-photo-375114.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Quiet moon in the night sky">
+          <div class="mood-overlay">
+            <h4 class="display-font mb-1">Midnight Thoughts</h4>
+            <small><i class="bi bi-moon-stars me-1"></i> calm &amp; dreamy</small>
+          </div>
+        </div>
+      </a>
+    </div>
+    <!-- Mood card 2: In Love -->
+    <div class="col-md-6 col-lg-3">
+      <a href="mood-in-love.html" class="text-decoration-none">
+        <div class="card mood-card">
+          <img src="https://i.pinimg.com/736x/01/e8/69/01e86990e2ae08c9ff29c82f09eff6f8.jpg" alt="Soft pink flowers">
+          <div class="mood-overlay">
+            <h4 class="display-font mb-1">In Love</h4>
+            <small><i class="bi bi-heart-fill me-1"></i> warm &amp; romantic</small>
+          </div>
+        </div>
+      </a>
+    </div>
+    <!-- Mood card 3: Main Character -->
+    <div class="col-md-6 col-lg-3">
+      <a href="mood-main-character.html" class="text-decoration-none">
+        <div class="card mood-card">
+          <img src="https://i.pinimg.com/1200x/b6/c4/f3/b6c4f3ec3ba62c4f303cdc04dd5a9739.jpg" alt="City lights at night">
+          <div class="mood-overlay">
+            <h4 class="display-font mb-1">Main Character</h4>
+            <small><i class="bi bi-stars me-1"></i> bold &amp; cinematic</small>
+          </div>
+        </div>
+      </a>
+    </div>
+    <!-- Mood card 4: Nostalgic -->
+    <div class="col-md-6 col-lg-3">
+      <a href="mood-nostalgic.html" class="text-decoration-none">
+        <div class="card mood-card">
+          <img src="https://i.pinimg.com/1200x/85/9d/24/859d24d7b0d89a6f2e4e31d3d4f235a3.jpg" alt="Old cassette tapes">
+          <div class="mood-overlay">
+            <h4 class="display-font mb-1">Nostalgic</h4>
+            <small><i class="bi bi-clock-history me-1"></i> soft &amp; remembered</small>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURED PLAYLISTS ================= -->
+<section class="py-5" style="background:#f5eafa">
+  <div class="container py-3">
+    <div class="d-flex justify-content-between align-items-end mb-4 flex-wrap gap-2">
+      <div>
+        <h2 class="section-title d-inline-block">Featured Playlists</h2>
+        <p class="text-muted mt-2 mb-0">Curated by MelodyMuse for every kind of day.</p>
+      </div>
+      <a href="my-playlists.html" class="btn btn-outline-brand btn-sm">See All</a>
+    </div>
+
+    <div class="row g-4">
+      
+<div class="col-md-6 col-lg-3">
+  <div class="card h-100 p-3 text-center">
+    <img src="https://i.pinimg.com/736x/a7/2c/7a/a72c7a1a68816fda7e90663beea4fe53.jpg" class="artwork-square" alt="Soft Piano Evenings playlist cover">
+    <div class="card-body p-2">
+      <h5 class="fw-bold">Bollywood Hit</h5>
+      <p class="small text-muted mb-3">A little drama, a little romance, and melodies that stay with you.</p>
+      <a href="#" class="btn btn-outline-brand btn-sm">Play Now <i class="bi bi-play-circle"></i></a>
+    </div>
+  </div>
+</div>
+      
+<div class="col-md-6 col-lg-3">
+  <div class="card h-100 p-3 text-center">
+    <img src="https://i.pinimg.com/736x/6b/10/8b/6b108b36c451f77b796ac8d8749557dc.jpg" class="artwork-square" alt="Stadium Energy playlist cover">
+    <div class="card-body p-2">
+      <h5 class="fw-bold">Certified Bangers</h5>
+      <p class="small text-muted mb-3">Only bangers, zero skips. You know the vibe.</p>
+      <a href="#" class="btn btn-outline-brand btn-sm">Play Now <i class="bi bi-play-circle"></i></a>
+    </div>
+  </div>
+</div>
+      
+<div class="col-md-6 col-lg-3">
+  <div class="card h-100 p-3 text-center">
+    <img src="https://i.pinimg.com/736x/c2/88/60/c28860b630d47ed20ec2faedca5d4e34.jpg" class="artwork-square" alt="Late Night Study playlist cover">
+    <div class="card-body p-2">
+      <h5 class="fw-bold">Locked In</h5>
+      <p class="small text-muted mb-3">Headphones on, distractions off. It's grind time.</p>
+      <a href="#" class="btn btn-outline-brand btn-sm">Play Now <i class="bi bi-play-circle"></i></a>
+    </div>
+  </div>
+</div>
+      
+<div class="col-md-6 col-lg-3">
+  <div class="card h-100 p-3 text-center">
+    <img src="https://i.pinimg.com/736x/7c/b9/e2/7cb9e21faab8061339737b19ea092752.jpg" class="artwork-square" alt="Acoustic Sunrise playlist cover">
+    <div class="card-body p-2">
+      <h5 class="fw-bold">Daydreams</h5>
+      <p class="small text-muted mb-3">for the feelings that never really leave.</p>
+      <a href="#" class="btn btn-outline-brand btn-sm">Play Now <i class="bi bi-play-circle"></i></a>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRENDING SONGS ================= -->
+<section class="container py-5">
+  <div class="text-center mb-5">
+    <h2 class="section-title d-inline-block">Trending This Week</h2>
+    <p class="text-muted mt-3">The songs everyone is humming right now. Press play for a preview.</p>
+  </div>
+
+  <div class="row g-4">
+    
+<div class="col-6 col-md-4 col-lg-3">
+  <div class="card h-100 p-3">
+    <img src="https://i.pinimg.com/originals/25/34/e5/2534e5eb8bdd1b96bd5ec551fb14148f.jpg" class="artwork-square" alt="Golden Hour album artwork">
+    <div class="card-body text-center p-2">
+      <h6 class="fw-bold mb-0">The Weeknd</h6>
+      <small class="text-muted">STARBOY</small>
+    </div>
+    <audio controls preload="none" src="music/starboy.mp3"></audio>
+  </div>
+</div>
+    
+<div class="col-6 col-md-4 col-lg-3">
+  <div class="card h-100 p-3">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.3PwLZ00E2h8D1cXNTzNgGAHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="artwork-square" alt="After Midnight album artwork">
+    <div class="card-body text-center p-2">
+      <h6 class="fw-bold mb-0">Arijit Singh</h6>
+      <small class="text-muted">BEST OF ARIJIT SINGH</small>
+    </div>
+    <audio controls preload="none" src="music/wahi.mp3"></audio>
+  </div>
+</div>
+    
+<div class="col-6 col-md-4 col-lg-3">
+  <div class="card h-100 p-3">
+    <img src="https://tse1.explicit.bing.net/th/id/OIP.Ygw0hJ5U_NUdItBLuC-t4AAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="artwork-square" alt="Summer Letters album artwork">
+    <div class="card-body text-center p-2">
+      <h6 class="fw-bold mb-0">Ariana Grande</h6>
+      <small class="text-muted">ETERNAL SUNSHINE</small>
+    </div>
+    <audio controls preload="none" src="music/youre-just.mp3"></audio>
+  </div>
+</div>
+    
+<div class="col-6 col-md-4 col-lg-3">
+  <div class="card h-100 p-3">
+    <img src="https://www.billboard.com/wp-content/uploads/2026/03/bts-comeback-live-2026-billboard-1800.jpg" class="artwork-square" alt="Rewind album artwork">
+    <div class="card-body text-center p-2">
+      <h6 class="fw-bold mb-0">BTS</h6>
+      <small class="text-muted">ARIRANG</small>
+    </div>
+    <audio controls preload="none" src="music/arirang.mp3"></audio>
+  </div>
+</div>
+  </div>
+</section>
+
+<!-- ================= MUSIC DIARY PREVIEW ================= -->
+<section class="py-5" style="background:#f5eafa">
+  <div class="container py-3">
+    <div class="row align-items-center gy-4">
+      <div class="col-lg-6">
+        <img src="https://images.pexels.com/photos/974198/pexels-photo-974198.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="An open music journal with notes" class="img-fluid rounded-4 shadow">
+      </div>
+      <div class="col-lg-6 text-center text-lg-start">
+        <h2 class="section-title d-inline-block">Your Music Diary</h2>
+        <p class="text-muted mt-3">
+          A scrapbook of the songs you loved. Save a song, write a little note about
+          why it mattered, and look back on your memories anytime.
+        </p>
+        <ul class="list-unstyled text-muted">
+          <li class="mb-2"><i class="bi bi-journal-heart text-danger me-2"></i>Pin songs with the date you saved them</li>
+          <li class="mb-2"><i class="bi bi-pencil text-danger me-2"></i>Write a personal note for each memory</li>
+          <li class="mb-2"><i class="bi bi-images text-danger me-2"></i>Cute scrapbook-style pages</li>
+        </ul>
+        <a href="diary.html" class="btn btn-brand mt-2">Open My Diary <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer mt-5 py-5">
+  <div class="container text-center">
+    <h5 class="brand-name mb-1">&#9835; MelodyMuse</h5>
+    <p class="mb-3">Your Music, Your Mood, Your Memories</p>
+    <p class="mb-3 small">
+      <a href="index.html">Home</a> &nbsp;&bull;&nbsp;
+      <a href="my-playlists.html">My Playlists</a> &nbsp;&bull;&nbsp;
+      <a href="diary.html">Music Diary</a> &nbsp;&bull;&nbsp;
+      <a href="about.html">About</a>
+    </p>
+    
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
