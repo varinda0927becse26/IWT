@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Midnight Thoughts | MelodyMuse</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <span style="font-size:1.5rem">&#9835;</span> MelodyMuse
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto gap-lg-2">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Mood
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="mood-midnight.html">Midnight Thoughts</a></li>
+            <li><a class="dropdown-item" href="mood-in-love.html">In Love</a></li>
+            <li><a class="dropdown-item" href="mood-main-character.html">Main Character</a></li>
+            <li><a class="dropdown-item" href="mood-nostalgic.html">Nostalgic</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="my-playlists.html">My Playlists</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="diary.html">Music Diary</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="about.html">About</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- Mood banner -->
+<section class="hero py-5 text-center">
+  <div class="container py-4">
+    <span class="chip mb-3">&#9879; Midnight mood</span>
+    <h1 class="display-font display-5 text-gradient mb-3">Midnight Thoughts</h1>
+    <p class="text-muted mx-auto" style="max-width:560px">Quiet songs for 2 AM overthinking, dreamy wandering and slow breathing.</p>
+  </div>
+</section>
+
+<!-- Playlist header: big cover + info -->
+<section class="container py-5">
+  <div class="rounded-box p-4 p-lg-5">
+    <div class="row align-items-center gy-4">
+      <div class="col-md-4 text-center">
+        <img src="https://images.pexels.com/photos/375114/pexels-photo-375114.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="artwork-square shadow-lg" style="max-width:280px" alt="Midnight Thoughts playlist cover">
+      </div>
+      <div class="col-md-8">
+        <span class="chip mb-2"><i class='bi bi-moon-stars me-1'></i>Calm &bull; Dreamy &bull; Slow</span>
+        <h2 class="display-font fw-bold">Midnight Thoughts Playlist</h2>
+        <p class="text-muted">For the hours when the world sleeps and your thoughts get loud. Dim the lights, put your headphones on, and let these songs keep you company.</p>
+        <p class="small text-muted mb-3"><i class="bi bi-music-note-list me-1"></i>4 sample songs &bull; preview players included</p>
+        <a href="my-playlists.html" class="btn btn-brand"><i class="bi bi-heart me-1"></i>Save to My Playlists</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Song list -->
+<section class="container pb-5">
+  <h3 class="section-title d-inline-block mb-4">Songs in this mood</h3>
+  <div class="row g-4">
+    
+<div class="col-md-6">
+  <div class="card h-100 p-3">
+    <div class="d-flex gap-3 align-items-center">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.DAf8ipEq0Y9KRM966GsdngHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="artwork-square" style="width:80px;height:80px;flex-shrink:0" alt="Starlit album artwork">
+      <div class="flex-grow-1 min-width-0">
+        <h6 class="fw-bold mb-0 text-truncate">Reflections</h6>
+        <small class="text-muted d-block mb-1">The Neighbourhood &bull; <em>Hard To Imagine The Neighbourhood Ever Changing </em></small>
+        <audio controls preload="none" src="music/midnight.mp3.mp3"></audio>
+      </div>
+      <span class="chip d-none d-lg-inline">3:42</span>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6">
+  <div class="card h-100 p-3">
+    <div class="d-flex gap-3 align-items-center">
+      <img src="https://images.pexels.com/photos/10902142/pexels-photo-10902142.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="artwork-square" style="width:80px;height:80px;flex-shrink:0" alt="Night Maps album artwork">
+      <div class="flex-grow-1 min-width-0">
+        <h6 class="fw-bold mb-0 text-truncate">Slow Constellations</h6>
+        <small class="text-muted d-block mb-1">Echo Harbour &bull; <em>Night Maps</em></small>
+        <audio controls preload="none" src="https://cdn.pixabay.com/audio/2022/03/10/audio_1718c4f7f6.mp3"></audio>
+      </div>
+      <span class="chip d-none d-lg-inline">4:05</span>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6">
+  <div class="card h-100 p-3">
+    <div class="d-flex gap-3 align-items-center">
+      <img src="https://images.pexels.com/photos/68357/pexels-photo-68357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="artwork-square" style="width:80px;height:80px;flex-shrink:0" alt="Blue Hours album artwork">
+      <div class="flex-grow-1 min-width-0">
+        <h6 class="fw-bold mb-0 text-truncate">Rain on My Window</h6>
+        <small class="text-muted d-block mb-1">Soft Static &bull; <em>Blue Hours</em></small>
+        <audio controls preload="none" src="https://cdn.pixabay.com/audio/2022/03/10/audio_1718c4f7f6.mp3"></audio>
+      </div>
+      <span class="chip d-none d-lg-inline">3:18</span>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6">
+  <div class="card h-100 p-3">
+    <div class="d-flex gap-3 align-items-center">
+      <img src="https://images.pexels.com/photos/18974149/pexels-photo-18974149.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" class="artwork-square" style="width:80px;height:80px;flex-shrink:0" alt="Quiet Rooms album artwork">
+      <div class="flex-grow-1 min-width-0">
+        <h6 class="fw-bold mb-0 text-truncate">Whisper of the Dark</h6>
+        <small class="text-muted d-block mb-1">Ivory Lullaby &bull; <em>Quiet Rooms</em></small>
+        <audio controls preload="none" src="https://cdn.pixabay.com/audio/2022/03/10/audio_1718c4f7f6.mp3"></audio>
+      </div>
+      <span class="chip d-none d-lg-inline">5:01</span>
+    </div>
+  </div>
+</div>
+  </div>
+
+  <p class="divider-star mt-5">&#9834; &#9835; &#9834;</p>
+
+  <!-- Links to the other moods so visitors can keep exploring -->
+  <div class="text-center">
+    <h5 class="display-font mb-3">Try another mood</h5>
+    <div class="d-flex flex-wrap justify-content-center gap-2">
+      <a class="btn btn-outline-brand btn-sm" href="mood-midnight.html">Midnight Thoughts</a>
+      <a class="btn btn-outline-brand btn-sm" href="mood-in-love.html">In Love</a>
+      <a class="btn btn-outline-brand btn-sm" href="mood-main-character.html">Main Character</a>
+      <a class="btn btn-outline-brand btn-sm" href="mood-nostalgic.html">Nostalgic</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer mt-5 py-5">
+  <div class="container text-center">
+    <h5 class="brand-name mb-1">&#9835; MelodyMuse</h5>
+    <p class="mb-3">Your Music, Your Mood, Your Memories</p>
+    <p class="mb-3 small">
+      <a href="index.html">Home</a> &nbsp;&bull;&nbsp;
+      <a href="my-playlists.html">My Playlists</a> &nbsp;&bull;&nbsp;
+      <a href="diary.html">Music Diary</a> &nbsp;&bull;&nbsp;
+      <a href="about.html">About</a>
+    </p>
+    <p class="mb-0 small opacity-75">A college CSE project &bull; Built with HTML5, CSS3 and Bootstrap 5</p>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
