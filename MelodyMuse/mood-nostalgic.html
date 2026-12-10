@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nostalgic | MelodyMuse</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <span style="font-size:1.5rem">&#9835;</span> MelodyMuse
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto gap-lg-2">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Mood
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="mood-midnight.html">Midnight Thoughts</a></li>
+            <li><a class="dropdown-item" href="mood-in-love.html">In Love</a></li>
+            <li><a class="dropdown-item" href="mood-main-character.html">Main Character</a></li>
+            <li><a class="dropdown-item" href="mood-nostalgic.html">Nostalgic</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="my-playlists.html">My Playlists</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="diary.html">Music Diary</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="about.html">About</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- Mood banner -->
+<section class="hero py-5 text-center">
+  <div class="container py-4">
+    <span class="chip mb-3">&#9202; Nostalgic mood</span>
+    <h1 class="display-font display-5 text-gradient mb-3">Nostalgic</h1>
+    <p class="text-muted mx-auto" style="max-width:560px">Old cassettes, faded photos and songs that feel like coming home.</p>
+  </div>
+</section>
+
+<!-- Playlist header: big cover + info -->
+<section class="container py-5">
+  <div class="rounded-box p-4 p-lg-5">
+    <div class="row align-items-center gy-4">
+      <div class="col-md-4 text-center">
+        <img src="https://i.pinimg.com/1200x/85/9d/24/859d24d7b0d89a6f2e4e31d3d4f235a3.jpg" class="artwork-square shadow-lg" style="max-width:280px" alt="Nostalgic playlist cover">
+      </div>
+      <div class="col-md-8">
+        <span class="chip mb-2"><i class='bi bi-clock-history me-1'></i>Soft &bull; Remembered &bull; Vintage</span>
+        <h2 class="display-font fw-bold">Nostalgic Playlist</h2>
+        <p class="text-muted">Some songs are time machines. Press play and go back to summers that smelled like sunscreen and bedrooms covered in posters.</p>
+        <p class="small text-muted mb-3"><i class="bi bi-music-note-list me-1"></i>4 sample songs &bull; preview players included</p>
+        <a href="my-playlists.html" class="btn btn-brand"><i class="bi bi-heart me-1"></i>Save to My Playlists</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Song list -->
+<section class="container pb-5">
+  <h3 class="section-title d-inline-block mb-4">Songs in this mood</h3>
+  <div class="row g-4">
+    
+<div class="col-md-6">
+  <div class="card h-100 p-3">
+    <div class="d-flex gap-3 align-items-center">
+      <img src="https://rukminim1.flixcart.com/image/832/832/av-media/music/q/z/p/pal-pal-dil-ke-paas-original-imadpmgkyb6kznqx.jpeg?q=70" class="artwork-square" style="width:80px;height:80px;flex-shrink:0" alt="Rewind album artwork">
+      <div class="flex-grow-1 min-width-0">
+        <h6 class="fw-bold mb-0 text-truncate">Pal Pal Dil Ke Paas</h6>
+        <small class="text-muted d-block mb-1">Kishore Kumar &bull; <em>Rewind</em></small>
+        <audio controls preload="none" src="music/pal-pal-dil-ke-paas.mp3"></audio>
+      </div>
+      <span class="chip d-none d-lg-inline">3:37</span>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6">
+  <div class="card h-100 p-3">
+    <div class="d-flex gap-3 align-items-center">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.oMgCYkfC37ftU-sS5wbBGAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="artwork-square" style="width:80px;height:80px;flex-shrink:0" alt="Faded Polaroids album artwork">
+      <div class="flex-grow-1 min-width-0">
+        <h6 class="fw-bold mb-0 text-truncate">Jaane woh kaise log the jinke pyaar ko pyaar mila</h6>
+        <small class="text-muted d-block mb-1">Hemant Kumar &bull; <em>90`s hit</em></small>
+        <audio controls preload="none" src="music/jane-vokaise-log-the.mp3"></audio>
+      </div>
+      <span class="chip d-none d-lg-inline">4:44</span>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6">
+  <div class="card h-100 p-3">
+    <div class="d-flex gap-3 align-items-center">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.5_fQRU5s9sBS9Cw_yW-clQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="artwork-square" style="width:80px;height:80px;flex-shrink:0" alt="Heirloom album artwork">
+      <div class="flex-grow-1 min-width-0">
+        <h6 class="fw-bold mb-0 text-truncate">Itna na mujhse tu pyaar badha</h6>
+        <small class="text-muted d-block mb-1">Talat mahmood & lata mangeshkar &bull; <em>60`s</em></small>
+        <audio controls preload="none" src="music/itna-na-mujse.mp3"></audio>
+      </div>
+      <span class="chip d-none d-lg-inline">3:12</span>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-6">
+  <div class="card h-100 p-3">
+    <div class="d-flex gap-3 align-items-center">
+      <img src="https://th.bing.com/th/id/OIP.O4b5TOM2s1fICrHDaa50tAHaEK?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" class="artwork-square" style="width:80px;height:80px;flex-shrink:0" alt="Home Tapes album artwork">
+      <div class="flex-grow-1 min-width-0">
+        <h6 class="fw-bold mb-0 text-truncate">Kya Hua Tera Wada</h6>
+        <small class="text-muted d-block mb-1">Mohammed Rafi & Sushma Shreshtha &bull; <em>90`s hit</em></small>
+        <audio controls preload="none" src="music/kya-hua-tera-waada.mp3"></audio>
+      </div>
+      <span class="chip d-none d-lg-inline">4:02</span>
+    </div>
+  </div>
+</div>
+  </div>
+
+  <p class="divider-star mt-5">&#9834; &#9835; &#9834;</p>
+
+  <!-- Links to the other moods so visitors can keep exploring -->
+  <div class="text-center">
+    <h5 class="display-font mb-3">Try another mood</h5>
+    <div class="d-flex flex-wrap justify-content-center gap-2">
+      <a class="btn btn-outline-brand btn-sm" href="mood-midnight.html">Midnight Thoughts</a>
+      <a class="btn btn-outline-brand btn-sm" href="mood-in-love.html">In Love</a>
+      <a class="btn btn-outline-brand btn-sm" href="mood-main-character.html">Main Character</a>
+      <a class="btn btn-outline-brand btn-sm" href="mood-nostalgic.html">Nostalgic</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer mt-5 py-5">
+  <div class="container text-center">
+    <h5 class="brand-name mb-1">&#9835; MelodyMuse</h5>
+    <p class="mb-3">Your Music, Your Mood, Your Memories</p>
+    <p class="mb-3 small">
+      <a href="index.html">Home</a> &nbsp;&bull;&nbsp;
+      <a href="my-playlists.html">My Playlists</a> &nbsp;&bull;&nbsp;
+      <a href="diary.html">Music Diary</a> &nbsp;&bull;&nbsp;
+      <a href="about.html">About</a>
+    </p>
+    <p class="mb-0 small opacity-75">A college CSE project &bull; Built with HTML5, CSS3 and Bootstrap 5</p>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
